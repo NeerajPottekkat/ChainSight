@@ -1,0 +1,11 @@
+product_id,name,category,stock,reorder_level,unit_price
+P001,Laptop,Electronics,15,20,850.00
+P002,Mouse,Electronics,5,10,25.00
+P003,Keyboard,Electronics,0,15,45.00
+P004,Desk Chair,Furniture,30,10,200.00
+P005,Monitor,Electronics,8,10,300.00
+P006,Notebook,Stationery,100,50,2.50
+P007,Pen Set,Stationery,3,20,5.00
+P008,Standing Desk,Furniture,2,5,450.00
+P009,Webcam,Electronics,12,10,75.00
+P010,Headphones,Electronics,0,8,120.00

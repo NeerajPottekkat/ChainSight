@@ -1,0 +1,4 @@
+supplier_id,name,country,reliability_score,total_orders,contact_email
+S001,TechCorp,India,92,150,techcorp@supplier.com
+S002,GlobalParts,China,78,200,globalparts@supplier.com
+S003,SwiftSupply,Germany,88,120,swiftsupply@supplier.com
